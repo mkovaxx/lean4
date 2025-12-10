@@ -1,0 +1,3 @@
+[submodule "src/nucleus"]
+	path = src/nucleus
+	url = git@github.com:mkovaxx/nucleus.git
